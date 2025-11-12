@@ -30,9 +30,9 @@ class EnterpriseConfigurationManager {
              * Configure your Lavalink server for audio processing
              */
             lavalink: {
-                host: EnvironmentVariableProcessor.LAVALINK_HOST || "lavalink.aiko-project.xyz", 
-                port: EnvironmentVariableProcessor.LAVALINK_PORT || 2333,       
-                password: EnvironmentVariableProcessor.LAVALINK_PASSWORD || "Rikka", 
+                host: EnvironmentVariableProcessor.LAVALINK_HOST || "pnode1.danbot.host", 
+                port: EnvironmentVariableProcessor.LAVALINK_PORT || 1226,       
+                password: EnvironmentVariableProcessor.LAVALINK_PASSWORD || "susara", 
                 secure: EnvironmentVariableProcessor.LAVALINK_SECURE === 'false' || false
             },
             
@@ -102,3 +102,4 @@ module.exports = primaryApplicationConfiguration;
  * Use environment variables in production!
 
  */
+
