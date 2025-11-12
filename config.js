@@ -30,10 +30,10 @@ class EnterpriseConfigurationManager {
              * Configure your Lavalink server for audio processing
              */
             lavalink: {
-                host: EnvironmentVariableProcessor.LAVALINK_HOST || "wintr.wisp.uno", 
-                port: EnvironmentVariableProcessor.LAVALINK_PORT || 10534,       
-                password: EnvironmentVariableProcessor.LAVALINK_PASSWORD || "S!_-@#$4720@#!=_", 
-                secure: EnvironmentVariableProcessor.LAVALINK_SECURE === 'true' || false
+                host: EnvironmentVariableProcessor.LAVALINK_HOST || "lavalink.aiko-project.xyz", 
+                port: EnvironmentVariableProcessor.LAVALINK_PORT || 2333,       
+                password: EnvironmentVariableProcessor.LAVALINK_PASSWORD || "Rikka", 
+                secure: EnvironmentVariableProcessor.LAVALINK_SECURE === 'false' || false
             },
             
             /**
@@ -41,11 +41,11 @@ class EnterpriseConfigurationManager {
              * Customize your bot's appearance and basic behavior
              */
             bot: {
-                prefix: EnvironmentVariableProcessor.BOT_PREFIX || "$",  // 👈 prefix (!, ?, etc)
+                prefix: EnvironmentVariableProcessor.BOT_PREFIX || ",",  // 👈 prefix (!, ?, etc)
                 ownerIds: ["744844506326630420"],      // 👈 ADD YOUR DISCORD ID HERE
                 embedColor: 0x00AE86,               // 👈 Bot embed color (hex)
                 supportServer: "No 😴",    // 👈 Your support server link
-                defaultStatus: "Listening To C418"         // 👈 Bot status message
+                defaultStatus: "Listening To Ritviz"         // 👈 Bot status message
             },
             
             features: this.constructAdvancedFeatureConfiguration()
@@ -100,4 +100,5 @@ module.exports = primaryApplicationConfiguration;
  * ⚠️ SECURITY WARNING:
  * Never share your bot token or database URI publicly!
  * Use environment variables in production!
+
  */
