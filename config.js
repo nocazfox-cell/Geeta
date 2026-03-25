@@ -30,10 +30,10 @@ class EnterpriseConfigurationManager {
              * Configure your Lavalink server for audio processing
              */
             lavalink: {
-                host: EnvironmentVariableProcessor.LAVALINK_HOST || "zac.hidencloud.com", 
-                port: EnvironmentVariableProcessor.LAVALINK_PORT || 24627,       
-                password: EnvironmentVariableProcessor.LAVALINK_PASSWORD || "Kaun.Yuvraj", 
-                secure: EnvironmentVariableProcessor.LAVALINK_SECURE === 'false' || false
+                host: EnvironmentVariableProcessor.LAVALINK_HOST || "162.19.133.164", 
+                port: EnvironmentVariableProcessor.LAVALINK_PORT || 7918,       
+                password: EnvironmentVariableProcessor.LAVALINK_PASSWORD || "D-Radio", 
+                secure: EnvironmentVariableProcessor.LAVALINK_SECURE === 'true' || false
             },
             
             /**
